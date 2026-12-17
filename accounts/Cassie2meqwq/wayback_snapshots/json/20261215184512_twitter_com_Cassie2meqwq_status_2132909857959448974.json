@@ -1,0 +1,399 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2132210576139165697"
+      ],
+      "media_source_tweet_id": [
+        "2132210607739052349"
+      ]
+    },
+    "author_id": "2053366838248259584",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2132909857959448974",
+    "created_at": "2026-12-15T18:45:12.000Z",
+    "display_text_range": [
+      0,
+      41
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-15T19:45:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132909857959448974"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1203539757000736768",
+          "start": 3,
+          "username": "engravedbrat"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/l7VfAvURa7",
+          "end": 41,
+          "expanded_url": "https://x.com/xSxphentiax/status/2132210607739052349/video/1",
+          "media_key": "13_2132210576139165697",
+          "start": 18,
+          "url": "https://t.co/l7VfAvURa7"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132909857959448974",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "13_2132210576139165697"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 373
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132718137275531546",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @engravedbrat: https://t.co/l7VfAvURa7"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 18202,
+        "height": 576,
+        "media_key": "13_2132210576139165697",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2132210576139165697/img/QuEt69Y9XNqq8xrN.jpg",
+        "public_metrics": {
+          "view_count": 17917
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 432000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2132210576139165697/vid/avc1/320x320/hpOUUtVnCrh9C_TH.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2132210576139165697/vid/avc1/576x576/RH0pb1xFUuTglA2G.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2132210576139165697/pl/MBy79RFZ4Kk8hC1p.m3u8?v=cfc"
+          }
+        ],
+        "width": 576
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2132210576139165697"
+          ],
+          "media_source_tweet_id": [
+            "2132210607739052349"
+          ]
+        },
+        "author_id": "2053366838248259584",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2132909857959448974",
+        "created_at": "2026-12-15T18:45:12.000Z",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T19:45:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132909857959448974"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1203539757000736768",
+              "start": 3,
+              "username": "engravedbrat"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/l7VfAvURa7",
+              "end": 41,
+              "expanded_url": "https://x.com/xSxphentiax/status/2132210607739052349/video/1",
+              "media_key": "13_2132210576139165697",
+              "start": 18,
+              "url": "https://t.co/l7VfAvURa7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132909857959448974",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2132210576139165697"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 373
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132718137275531546",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @engravedbrat: https://t.co/l7VfAvURa7"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2132210576139165697"
+          ],
+          "media_source_tweet_id": [
+            "2132210607739052349"
+          ]
+        },
+        "author_id": "1203539757000736768",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2132718137275531546",
+        "created_at": "2026-12-15T06:03:22.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T07:03:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132718137275531546"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/l7VfAvURa7",
+              "end": 23,
+              "expanded_url": "https://x.com/xSxphentiax/status/2132210607739052349/video/1",
+              "media_key": "13_2132210576139165697",
+              "start": 0,
+              "url": "https://t.co/l7VfAvURa7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132718137275531546",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2132210576139165697"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 109,
+          "impression_count": 7732,
+          "like_count": 1034,
+          "quote_count": 1,
+          "reply_count": 3,
+          "retweet_count": 373
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/l7VfAvURa7"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2132210576139165697"
+          ]
+        },
+        "author_id": "1434233713513189380",
+        "conversation_id": "2132210607739052349",
+        "created_at": "2026-12-13T20:26:38.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T21:26:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132210607739052349"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/oz5oCQyIb5",
+              "end": 23,
+              "expanded_url": "https://x.com/xSxphentiax/status/2132210607739052349/video/1",
+              "media_key": "13_2132210576139165697",
+              "start": 0,
+              "url": "https://t.co/oz5oCQyIb5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132210607739052349",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2132210576139165697"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 448,
+          "impression_count": 46411,
+          "like_count": 4113,
+          "quote_count": 26,
+          "reply_count": 7,
+          "retweet_count": 1489
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/oz5oCQyIb5"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-10T06:50:59.000Z",
+        "description": "| 已成年| BPD | OVERDOSE | BISEXUAL | 文青病｜语言是 中韩英|查成分互fo \n号主精神病，自私自利，为发言致歉，爱你们",
+        "id": "2053366838248259584",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2132909857959448974",
+        "name": "丢掉那些药",
+        "pinned_tweet_id": "2057485786535313415",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2053366838248259584/1779364146",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2057427639531638786/4bR3vvpl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 189,
+          "following_count": 195,
+          "like_count": 749,
+          "listed_count": 0,
+          "media_count": 26,
+          "tweet_count": 954
+        },
+        "url": "",
+        "username": "Cassie2meqwq",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-12-08T05:00:21.000Z",
+        "description": "sick perverted girl archive",
+        "id": "1203539757000736768",
+        "is_identity_verified": false,
+        "location": "Heaven’s Night",
+        "most_recent_tweet_id": "2132719507181293843",
+        "name": "fujo ✩",
+        "pinned_tweet_id": "2118241569543426315",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1203539757000736768/1795745598",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126137008770646017/oss7_zhW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 384,
+          "following_count": 72,
+          "like_count": 14437,
+          "listed_count": 1,
+          "media_count": 138,
+          "tweet_count": 8786
+        },
+        "url": "",
+        "username": "engravedbrat",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

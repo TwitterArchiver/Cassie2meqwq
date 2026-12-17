@@ -1,0 +1,203 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2053366838248259584",
+    "conversation_id": "2117649743950327953",
+    "created_at": "2026-11-03T16:06:57.000Z",
+    "display_text_range": [
+      0,
+      10
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T17:06:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2117649743950327953"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/ovo000h/status…",
+          "end": 34,
+          "expanded_url": "https://twitter.com/ovo000h/status/2117548481036587216",
+          "start": 11,
+          "url": "https://t.co/BdVU7G1nku"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117649743950327953",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117548481036587216",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "只有这个可以依靠了呀 https://t.co/BdVU7G1nku"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2053366838248259584",
+        "conversation_id": "2117649743950327953",
+        "created_at": "2026-11-03T16:06:57.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T17:06:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117649743950327953"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/ovo000h/status…",
+              "end": 34,
+              "expanded_url": "https://twitter.com/ovo000h/status/2117548481036587216",
+              "start": 11,
+              "url": "https://t.co/BdVU7G1nku"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117649743950327953",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117548481036587216",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "只有这个可以依靠了呀 https://t.co/BdVU7G1nku"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1972097139896684544",
+        "conversation_id": "2117548481036587216",
+        "created_at": "2026-11-03T09:24:34.000Z",
+        "display_text_range": [
+          0,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T10:24:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117548481036587216"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2117548481036587216",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 9072,
+          "like_count": 308,
+          "quote_count": 6,
+          "reply_count": 21,
+          "retweet_count": 22
+        },
+        "reply_settings": "everyone",
+        "text": "这些年疯狂的驼背、撕嘴皮、暴饮暴食给你带来安全感了吗"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-10T06:50:59.000Z",
+        "description": "| 已成年| BPD | OVERDOSE | BISEXUAL | 文青病｜语言是 中韩英|查成分互fo \n号主精神病，自私自利，为发言致歉，爱你们",
+        "id": "2053366838248259584",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117649743950327953",
+        "name": "肉芽",
+        "pinned_tweet_id": "2057485786535313415",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2053366838248259584/1779364146",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2057427639531638786/4bR3vvpl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 197,
+          "following_count": 198,
+          "like_count": 563,
+          "listed_count": 0,
+          "media_count": 22,
+          "tweet_count": 884
+        },
+        "url": "",
+        "username": "Cassie2meqwq",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-09-28T00:33:09.000Z",
+        "description": "活着玩的",
+        "id": "1972097139896684544",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117642757330321834",
+        "name": "社交孤儿",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113107687928123392/2ZHKUqSE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1433,
+          "following_count": 1,
+          "like_count": 210,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 192
+        },
+        "url": "",
+        "username": "ovo000h",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

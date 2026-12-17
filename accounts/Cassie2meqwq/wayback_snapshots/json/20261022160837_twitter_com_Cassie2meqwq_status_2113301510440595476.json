@@ -1,0 +1,636 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2112943457614618626",
+        "3_2112943461951528963",
+        "3_2112943469820047360",
+        "3_2112943475310329856"
+      ],
+      "media_source_tweet_id": [
+        "2112943483153711393",
+        "2112943483153711393",
+        "2112943483153711393",
+        "2112943483153711393"
+      ]
+    },
+    "author_id": "2053366838248259584",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Named people in the world like Nelson Mandela",
+          "id": "10",
+          "name": "Person"
+        },
+        "entity": {
+          "description": "Xi Jinping",
+          "id": "852769182315761664",
+          "name": "Xi Jinping"
+        }
+      },
+      {
+        "domain": {
+          "description": "Politicians in the world, like Joe Biden",
+          "id": "35",
+          "name": "Politician"
+        },
+        "entity": {
+          "description": "Xi Jinping",
+          "id": "852769182315761664",
+          "name": "Xi Jinping"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politics",
+          "id": "847878884917886977",
+          "name": "Politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Xi Jinping",
+          "id": "852769182315761664",
+          "name": "Xi Jinping"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politician",
+          "id": "1070032753834438656",
+          "name": "Political figures"
+        }
+      }
+    ],
+    "conversation_id": "2113301510440595476",
+    "created_at": "2026-10-22T16:08:37.000Z",
+    "display_text_range": [
+      0,
+      114
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T17:08:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113301510440595476"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1832847225346809856",
+          "start": 3,
+          "username": "MoQiuyao201314"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/6M8LlrG1Vi",
+          "end": 114,
+          "expanded_url": "https://x.com/MoQiuyao201314/status/2112943483153711393/photo/1",
+          "media_key": "3_2112943457614618626",
+          "start": 91,
+          "url": "https://t.co/6M8LlrG1Vi"
+        },
+        {
+          "display_url": "pic.x.com/6M8LlrG1Vi",
+          "end": 114,
+          "expanded_url": "https://x.com/MoQiuyao201314/status/2112943483153711393/photo/1",
+          "media_key": "3_2112943461951528963",
+          "start": 91,
+          "url": "https://t.co/6M8LlrG1Vi"
+        },
+        {
+          "display_url": "pic.x.com/6M8LlrG1Vi",
+          "end": 114,
+          "expanded_url": "https://x.com/MoQiuyao201314/status/2112943483153711393/photo/1",
+          "media_key": "3_2112943469820047360",
+          "start": 91,
+          "url": "https://t.co/6M8LlrG1Vi"
+        },
+        {
+          "display_url": "pic.x.com/6M8LlrG1Vi",
+          "end": 114,
+          "expanded_url": "https://x.com/MoQiuyao201314/status/2112943483153711393/photo/1",
+          "media_key": "3_2112943475310329856",
+          "start": 91,
+          "url": "https://t.co/6M8LlrG1Vi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113301510440595476",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2112943457614618626"
+      },
+      {
+        "media_key": "3_2112943461951528963"
+      },
+      {
+        "media_key": "3_2112943469820047360"
+      },
+      {
+        "media_key": "3_2112943475310329856"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 39
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112943483153711393",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @MoQiuyao201314: 中共培养奴才，台湾培养公民。从教材就可以看出来。\n中共的教科书不断强调共产党和习近平的执政合法性，而台湾的教科书则在积极培养学生的公民意识。 https://t.co/6M8LlrG1Vi"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1193,
+        "media_key": "3_2112943457614618626",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVKu4T2a4AIDH6D.jpg",
+        "width": 1593
+      },
+      {
+        "height": 1044,
+        "media_key": "3_2112943461951528963",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVKu4kAa4AMSnGr.jpg",
+        "width": 2048
+      },
+      {
+        "height": 750,
+        "media_key": "3_2112943469820047360",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVKu5BUa8AA8p4z.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1271,
+        "media_key": "3_2112943475310329856",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVKu5VxaAAAmvcf.jpg",
+        "width": 1304
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112943457614618626",
+            "3_2112943461951528963",
+            "3_2112943469820047360",
+            "3_2112943475310329856"
+          ],
+          "media_source_tweet_id": [
+            "2112943483153711393",
+            "2112943483153711393",
+            "2112943483153711393",
+            "2112943483153711393"
+          ]
+        },
+        "author_id": "2053366838248259584",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "Xi Jinping",
+              "id": "852769182315761664",
+              "name": "Xi Jinping"
+            }
+          },
+          {
+            "domain": {
+              "description": "Politicians in the world, like Joe Biden",
+              "id": "35",
+              "name": "Politician"
+            },
+            "entity": {
+              "description": "Xi Jinping",
+              "id": "852769182315761664",
+              "name": "Xi Jinping"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Xi Jinping",
+              "id": "852769182315761664",
+              "name": "Xi Jinping"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politician",
+              "id": "1070032753834438656",
+              "name": "Political figures"
+            }
+          }
+        ],
+        "conversation_id": "2113301510440595476",
+        "created_at": "2026-10-22T16:08:37.000Z",
+        "display_text_range": [
+          0,
+          114
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T17:08:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113301510440595476"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1832847225346809856",
+              "start": 3,
+              "username": "MoQiuyao201314"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/6M8LlrG1Vi",
+              "end": 114,
+              "expanded_url": "https://x.com/MoQiuyao201314/status/2112943483153711393/photo/1",
+              "media_key": "3_2112943457614618626",
+              "start": 91,
+              "url": "https://t.co/6M8LlrG1Vi"
+            },
+            {
+              "display_url": "pic.x.com/6M8LlrG1Vi",
+              "end": 114,
+              "expanded_url": "https://x.com/MoQiuyao201314/status/2112943483153711393/photo/1",
+              "media_key": "3_2112943461951528963",
+              "start": 91,
+              "url": "https://t.co/6M8LlrG1Vi"
+            },
+            {
+              "display_url": "pic.x.com/6M8LlrG1Vi",
+              "end": 114,
+              "expanded_url": "https://x.com/MoQiuyao201314/status/2112943483153711393/photo/1",
+              "media_key": "3_2112943469820047360",
+              "start": 91,
+              "url": "https://t.co/6M8LlrG1Vi"
+            },
+            {
+              "display_url": "pic.x.com/6M8LlrG1Vi",
+              "end": 114,
+              "expanded_url": "https://x.com/MoQiuyao201314/status/2112943483153711393/photo/1",
+              "media_key": "3_2112943475310329856",
+              "start": 91,
+              "url": "https://t.co/6M8LlrG1Vi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113301510440595476",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112943457614618626"
+          },
+          {
+            "media_key": "3_2112943461951528963"
+          },
+          {
+            "media_key": "3_2112943469820047360"
+          },
+          {
+            "media_key": "3_2112943475310329856"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 39
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112943483153711393",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @MoQiuyao201314: 中共培养奴才，台湾培养公民。从教材就可以看出来。\n中共的教科书不断强调共产党和习近平的执政合法性，而台湾的教科书则在积极培养学生的公民意识。 https://t.co/6M8LlrG1Vi"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112943457614618626",
+            "3_2112943461951528963",
+            "3_2112943469820047360",
+            "3_2112943475310329856"
+          ]
+        },
+        "author_id": "1832847225346809856",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "Xi Jinping",
+              "id": "852769182315761664",
+              "name": "Xi Jinping"
+            }
+          },
+          {
+            "domain": {
+              "description": "Politicians in the world, like Joe Biden",
+              "id": "35",
+              "name": "Politician"
+            },
+            "entity": {
+              "description": "Xi Jinping",
+              "id": "852769182315761664",
+              "name": "Xi Jinping"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Xi Jinping",
+              "id": "852769182315761664",
+              "name": "Xi Jinping"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politician",
+              "id": "1070032753834438656",
+              "name": "Political figures"
+            }
+          }
+        ],
+        "conversation_id": "2112943483153711393",
+        "created_at": "2026-10-21T16:25:57.000Z",
+        "display_text_range": [
+          0,
+          70
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T17:25:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112943483153711393"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/6M8LlrG1Vi",
+              "end": 94,
+              "expanded_url": "https://x.com/MoQiuyao201314/status/2112943483153711393/photo/1",
+              "media_key": "3_2112943457614618626",
+              "start": 71,
+              "url": "https://t.co/6M8LlrG1Vi"
+            },
+            {
+              "display_url": "pic.x.com/6M8LlrG1Vi",
+              "end": 94,
+              "expanded_url": "https://x.com/MoQiuyao201314/status/2112943483153711393/photo/1",
+              "media_key": "3_2112943461951528963",
+              "start": 71,
+              "url": "https://t.co/6M8LlrG1Vi"
+            },
+            {
+              "display_url": "pic.x.com/6M8LlrG1Vi",
+              "end": 94,
+              "expanded_url": "https://x.com/MoQiuyao201314/status/2112943483153711393/photo/1",
+              "media_key": "3_2112943469820047360",
+              "start": 71,
+              "url": "https://t.co/6M8LlrG1Vi"
+            },
+            {
+              "display_url": "pic.x.com/6M8LlrG1Vi",
+              "end": 94,
+              "expanded_url": "https://x.com/MoQiuyao201314/status/2112943483153711393/photo/1",
+              "media_key": "3_2112943475310329856",
+              "start": 71,
+              "url": "https://t.co/6M8LlrG1Vi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112943483153711393",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112943457614618626"
+          },
+          {
+            "media_key": "3_2112943461951528963"
+          },
+          {
+            "media_key": "3_2112943469820047360"
+          },
+          {
+            "media_key": "3_2112943475310329856"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 69,
+          "impression_count": 28416,
+          "like_count": 393,
+          "quote_count": 2,
+          "reply_count": 25,
+          "retweet_count": 39
+        },
+        "reply_settings": "everyone",
+        "text": "中共培养奴才，台湾培养公民。从教材就可以看出来。\n中共的教科书不断强调共产党和习近平的执政合法性，而台湾的教科书则在积极培养学生的公民意识。 https://t.co/6M8LlrG1Vi"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-10T06:50:59.000Z",
+        "description": "| 已成年| BD | OVERDOSE | BISEXUAL | 文青病｜语言是 中韩英|查成分互fo 不是同类请走开\n此帐号是号主反复飞翔中乱语和上学戒毒让人想死\n号主精神病，自私自利，为发言致歉，爱你们",
+        "id": "2053366838248259584",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113301510440595476",
+        "name": "酸性✝️",
+        "pinned_tweet_id": "2057485786535313415",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2053366838248259584/1779364146",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2057427639531638786/4bR3vvpl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 203,
+          "following_count": 203,
+          "like_count": 476,
+          "listed_count": 0,
+          "media_count": 22,
+          "tweet_count": 814
+        },
+        "url": "",
+        "username": "Cassie2meqwq",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-09-08T18:23:50.000Z",
+        "description": "为自由、民主而努力，我从不停歇。欢迎点赞转发，让我的声音能传播得更远。欢迎广大网友爆料，邮箱qiuyaomo201314@gmail.com",
+        "id": "1832847225346809856",
+        "is_identity_verified": false,
+        "location": "Los Angeles, CA",
+        "most_recent_tweet_id": "2113291391602450607",
+        "name": "Qiuyao Mo",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1832847225346809856/1726123864",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1833319040439476224/WHb-Fe77_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 39392,
+          "following_count": 44,
+          "like_count": 49,
+          "listed_count": 111,
+          "media_count": 3926,
+          "tweet_count": 12607
+        },
+        "url": "",
+        "username": "MoQiuyao201314",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

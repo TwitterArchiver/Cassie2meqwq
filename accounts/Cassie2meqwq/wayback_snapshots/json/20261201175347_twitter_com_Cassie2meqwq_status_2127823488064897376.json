@@ -1,0 +1,287 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2053366838248259584",
+    "conversation_id": "2127673925463318890",
+    "created_at": "2026-12-01T17:53:47.000Z",
+    "display_text_range": [
+      10,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T18:53:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127823488064897376"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1533391048000835584",
+          "start": 0,
+          "username": "zhiliaoX"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127823488064897376",
+    "in_reply_to_user_id": "1533391048000835584",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127673925463318890",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@zhiliaoX 这样活不如去死"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1080,
+        "media_key": "3_2127673914935664640",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYcEJxma4AAWbxo.jpg",
+        "width": 1920
+      },
+      {
+        "height": 1080,
+        "media_key": "3_2127673914973462528",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYcEJxvboAAeuFB.jpg",
+        "width": 1920
+      },
+      {
+        "height": 1080,
+        "media_key": "3_2127673914981847040",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYcEJxxbkAAIyQ7.jpg",
+        "width": 1920
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2053366838248259584",
+        "conversation_id": "2127673925463318890",
+        "created_at": "2026-12-01T17:53:47.000Z",
+        "display_text_range": [
+          10,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T18:53:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127823488064897376"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1533391048000835584",
+              "start": 0,
+              "username": "zhiliaoX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127823488064897376",
+        "in_reply_to_user_id": "1533391048000835584",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127673925463318890",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@zhiliaoX 这样活不如去死"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127673914935664640",
+            "3_2127673914973462528",
+            "3_2127673914981847040"
+          ]
+        },
+        "author_id": "1533391048000835584",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2127673925463318890",
+        "created_at": "2026-12-01T07:59:28.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T08:59:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127673925463318890"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/glaw3emR8z",
+              "end": 37,
+              "expanded_url": "https://x.com/zhiliaoX/status/2127673925463318890/photo/1",
+              "media_key": "3_2127673914935664640",
+              "start": 14,
+              "url": "https://t.co/glaw3emR8z"
+            },
+            {
+              "display_url": "pic.x.com/glaw3emR8z",
+              "end": 37,
+              "expanded_url": "https://x.com/zhiliaoX/status/2127673925463318890/photo/2",
+              "media_key": "3_2127673914973462528",
+              "start": 14,
+              "url": "https://t.co/glaw3emR8z"
+            },
+            {
+              "display_url": "pic.x.com/glaw3emR8z",
+              "end": 37,
+              "expanded_url": "https://x.com/zhiliaoX/status/2127673925463318890/photo/3",
+              "media_key": "3_2127673914981847040",
+              "start": 14,
+              "url": "https://t.co/glaw3emR8z"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127673925463318890",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2127673914935664640"
+          },
+          {
+            "media_key": "3_2127673914973462528"
+          },
+          {
+            "media_key": "3_2127673914981847040"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 146,
+          "impression_count": 29245,
+          "like_count": 323,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 15
+        },
+        "reply_settings": "everyone",
+        "text": "大佬告诉我的顶级规则怪谈！ https://t.co/glaw3emR8z"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-10T06:50:59.000Z",
+        "description": "| 已成年| BPD | OVERDOSE | BISEXUAL | 文青病｜语言是 中韩英|查成分互fo \n号主精神病，自私自利，为发言致歉，爱你们",
+        "id": "2053366838248259584",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127823488064897376",
+        "name": "丢掉那些药",
+        "pinned_tweet_id": "2057485786535313415",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2053366838248259584/1779364146",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2057427639531638786/4bR3vvpl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 189,
+          "following_count": 185,
+          "like_count": 681,
+          "listed_count": 0,
+          "media_count": 26,
+          "tweet_count": 935
+        },
+        "url": "",
+        "username": "Cassie2meqwq",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-06-05T10:11:37.000Z",
+        "description": "狼堡神评段子手灰灰\n天天出没于别人评论区\n关注我，你有福了！",
+        "id": "1533391048000835584",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2127819002491912297",
+        "name": "灰灰",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1533391048000835584/1792481602",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112447008741163008/DazimKPk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7953,
+          "following_count": 6994,
+          "like_count": 21262,
+          "listed_count": 11,
+          "media_count": 633,
+          "tweet_count": 16497
+        },
+        "url": "",
+        "username": "zhiliaoX",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,358 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2131938093515395072"
+      ],
+      "media_source_tweet_id": [
+        "2131938109223006699"
+      ]
+    },
+    "author_id": "2053366838248259584",
+    "conversation_id": "2132530239712677965",
+    "created_at": "2026-12-14T17:36:44.000Z",
+    "display_text_range": [
+      0,
+      84
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-14T18:36:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132530239712677965"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1800529213675741184",
+          "start": 3,
+          "username": "waichen187098"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/Bgg9A3Vehg",
+          "end": 84,
+          "expanded_url": "https://x.com/waichen187098/status/2131938109223006699/photo/1",
+          "media_key": "3_2131938093515395072",
+          "start": 61,
+          "url": "https://t.co/Bgg9A3Vehg"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132530239712677965",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2131938093515395072"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 84
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131938109223006699",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @waichen187098: 愈美片普瑞巴林长期有货\n转发+关注+点赞+评论 我将抽3个人送1盒愈美片 邮费自理 https://t.co/Bgg9A3Vehg"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1707,
+        "media_key": "3_2131938093515395072",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZYqZosb0AATnKK.jpg",
+        "width": 1280
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2131938093502726144",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZYqZopagAAtCvw.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2131938093506932736",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZYqZoqasAAQ55W.jpg",
+        "width": 1536
+      },
+      {
+        "height": 1280,
+        "media_key": "3_2131938093506985984",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZYqZoqbgAA4281.jpg",
+        "width": 1707
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131938093515395072"
+          ],
+          "media_source_tweet_id": [
+            "2131938109223006699"
+          ]
+        },
+        "author_id": "2053366838248259584",
+        "conversation_id": "2132530239712677965",
+        "created_at": "2026-12-14T17:36:44.000Z",
+        "display_text_range": [
+          0,
+          84
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T18:36:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132530239712677965"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1800529213675741184",
+              "start": 3,
+              "username": "waichen187098"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Bgg9A3Vehg",
+              "end": 84,
+              "expanded_url": "https://x.com/waichen187098/status/2131938109223006699/photo/1",
+              "media_key": "3_2131938093515395072",
+              "start": 61,
+              "url": "https://t.co/Bgg9A3Vehg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132530239712677965",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2131938093515395072"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 84
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131938109223006699",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @waichen187098: 愈美片普瑞巴林长期有货\n转发+关注+点赞+评论 我将抽3个人送1盒愈美片 邮费自理 https://t.co/Bgg9A3Vehg"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131938093515395072",
+            "3_2131938093502726144",
+            "3_2131938093506932736",
+            "3_2131938093506985984"
+          ]
+        },
+        "author_id": "1800529213675741184",
+        "conversation_id": "2131938109223006699",
+        "created_at": "2026-12-13T02:23:49.000Z",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T03:23:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131938109223006699"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Bgg9A3Vehg",
+              "end": 65,
+              "expanded_url": "https://x.com/waichen187098/status/2131938109223006699/photo/1",
+              "media_key": "3_2131938093515395072",
+              "start": 42,
+              "url": "https://t.co/Bgg9A3Vehg"
+            },
+            {
+              "display_url": "pic.x.com/Bgg9A3Vehg",
+              "end": 65,
+              "expanded_url": "https://x.com/waichen187098/status/2131938109223006699/photo/2",
+              "media_key": "3_2131938093502726144",
+              "start": 42,
+              "url": "https://t.co/Bgg9A3Vehg"
+            },
+            {
+              "display_url": "pic.x.com/Bgg9A3Vehg",
+              "end": 65,
+              "expanded_url": "https://x.com/waichen187098/status/2131938109223006699/photo/3",
+              "media_key": "3_2131938093506932736",
+              "start": 42,
+              "url": "https://t.co/Bgg9A3Vehg"
+            },
+            {
+              "display_url": "pic.x.com/Bgg9A3Vehg",
+              "end": 65,
+              "expanded_url": "https://x.com/waichen187098/status/2131938109223006699/photo/4",
+              "media_key": "3_2131938093506985984",
+              "start": 42,
+              "url": "https://t.co/Bgg9A3Vehg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131938109223006699",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2131938093515395072"
+          },
+          {
+            "media_key": "3_2131938093502726144"
+          },
+          {
+            "media_key": "3_2131938093506932736"
+          },
+          {
+            "media_key": "3_2131938093506985984"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 10,
+          "impression_count": 3644,
+          "like_count": 145,
+          "quote_count": 0,
+          "reply_count": 86,
+          "retweet_count": 84
+        },
+        "reply_settings": "everyone",
+        "text": "愈美片普瑞巴林长期有货\n转发+关注+点赞+评论 我将抽3个人送1盒愈美片 邮费自理 https://t.co/Bgg9A3Vehg"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-10T06:50:59.000Z",
+        "description": "| 已成年| BPD | OVERDOSE | BISEXUAL | 文青病｜语言是 中韩英|查成分互fo \n号主精神病，自私自利，为发言致歉，爱你们",
+        "id": "2053366838248259584",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2132530239712677965",
+        "name": "丢掉那些药",
+        "pinned_tweet_id": "2057485786535313415",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2053366838248259584/1779364146",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2057427639531638786/4bR3vvpl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 185,
+          "following_count": 182,
+          "like_count": 737,
+          "listed_count": 0,
+          "media_count": 26,
+          "tweet_count": 952
+        },
+        "url": "",
+        "username": "Cassie2meqwq",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-11T14:03:28.000Z",
+        "description": "「诗人」前世@chenwai29719，07INFPaudhd/💊🩸/ftx非二元\n私信看到了都会回 没回就是o晕了 急事请打电话 消息没有通知",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 19,
+                "start": 6,
+                "username": "chenwai29719"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/chenwai310",
+                "end": 23,
+                "expanded_url": "https://t.me/chenwai310",
+                "start": 0,
+                "url": "https://t.co/b6UYfQUxVs"
+              }
+            ]
+          }
+        },
+        "id": "1800529213675741184",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2132044839848149107",
+        "name": "尘外（prym在售）",
+        "pinned_tweet_id": "2128240571345174862",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1800529213675741184/1773689714",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033628124311916546/g9IIycrJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 519,
+          "following_count": 141,
+          "like_count": 148,
+          "listed_count": 0,
+          "media_count": 47,
+          "tweet_count": 300
+        },
+        "url": "https://t.co/b6UYfQUxVs",
+        "username": "waichen187098",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

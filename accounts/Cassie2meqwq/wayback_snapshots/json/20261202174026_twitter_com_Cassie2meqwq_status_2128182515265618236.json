@@ -1,0 +1,337 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "7_781782861032542208"
+      ],
+      "media_source_tweet_id": [
+        "781783192135020544"
+      ]
+    },
+    "author_id": "2053366838248259584",
+    "conversation_id": "2128182515265618236",
+    "created_at": "2026-12-02T17:40:26.000Z",
+    "display_text_range": [
+      0,
+      92
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T18:40:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128182515265618236"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 49,
+          "start": 46,
+          "tag": "瀉血"
+        },
+        {
+          "end": 53,
+          "start": 50,
+          "tag": "自傷"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 13,
+          "id": "769727611517833216",
+          "start": 3,
+          "username": "knkngigi2"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/cjJESnLSBK",
+          "end": 92,
+          "expanded_url": "https://x.com/knkngigi2/status/781783192135020544/video/1",
+          "media_key": "7_781782861032542208",
+          "start": 69,
+          "url": "https://t.co/cjJESnLSBK"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128182515265618236",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "7_781782861032542208"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 659
+    },
+    "referenced_tweets": [
+      {
+        "id": "781783192135020544",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @knkngigi2: タグすまそ\n\n昨日すごかったんだよっ\nどばどばーどばどばー\n\n#瀉血 #自傷\n\n※血だめな人絶対見ちゃダメ https://t.co/cjJESnLSBK"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 18711,
+        "height": 1280,
+        "media_key": "7_781782861032542208",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/781782861032542208/pu/img/-HubwC35cWsaOxyn.jpg",
+        "public_metrics": {
+          "view_count": 102199
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/781782861032542208/pu/vid/720x1280/C9pPiBHsAlUVxcw6.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/781782861032542208/pu/vid/360x640/9MWk7AT4W0Jy-ngo.mp4"
+          },
+          {
+            "bit_rate": 320000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/781782861032542208/pu/vid/180x320/nTzJBE3lLv9Prs_z.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/781782861032542208/pu/pl/QGNUz4cq-8p_-0Ak.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "7_781782861032542208"
+          ],
+          "media_source_tweet_id": [
+            "781783192135020544"
+          ]
+        },
+        "author_id": "2053366838248259584",
+        "conversation_id": "2128182515265618236",
+        "created_at": "2026-12-02T17:40:26.000Z",
+        "display_text_range": [
+          0,
+          92
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T18:40:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128182515265618236"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 49,
+              "start": 46,
+              "tag": "瀉血"
+            },
+            {
+              "end": 53,
+              "start": 50,
+              "tag": "自傷"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 13,
+              "id": "769727611517833216",
+              "start": 3,
+              "username": "knkngigi2"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/cjJESnLSBK",
+              "end": 92,
+              "expanded_url": "https://x.com/knkngigi2/status/781783192135020544/video/1",
+              "media_key": "7_781782861032542208",
+              "start": 69,
+              "url": "https://t.co/cjJESnLSBK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128182515265618236",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "7_781782861032542208"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 659
+        },
+        "referenced_tweets": [
+          {
+            "id": "781783192135020544",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @knkngigi2: タグすまそ\n\n昨日すごかったんだよっ\nどばどばーどばどばー\n\n#瀉血 #自傷\n\n※血だめな人絶対見ちゃダメ https://t.co/cjJESnLSBK"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "7_781782861032542208"
+          ]
+        },
+        "author_id": "769727611517833216",
+        "conversation_id": "781783192135020544",
+        "created_at": "2016-09-30T09:10:12.000Z",
+        "display_text_range": [
+          0,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2016-09-30T09:40:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "781783192135020544"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 34,
+              "start": 31,
+              "tag": "瀉血"
+            },
+            {
+              "end": 38,
+              "start": 35,
+              "tag": "自傷"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/cjJESnLSBK",
+              "end": 77,
+              "expanded_url": "https://x.com/knkngigi2/status/781783192135020544/video/1",
+              "media_key": "7_781782861032542208",
+              "start": 54,
+              "url": "https://t.co/cjJESnLSBK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "781783192135020544",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "7_781782861032542208"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 43,
+          "impression_count": 0,
+          "like_count": 1761,
+          "quote_count": 54,
+          "reply_count": 53,
+          "retweet_count": 659
+        },
+        "reply_settings": "everyone",
+        "text": "タグすまそ\n\n昨日すごかったんだよっ\nどばどばーどばどばー\n\n#瀉血 #自傷\n\n※血だめな人絶対見ちゃダメ https://t.co/cjJESnLSBK"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-10T06:50:59.000Z",
+        "description": "| 已成年| BPD | OVERDOSE | BISEXUAL | 文青病｜语言是 中韩英|查成分互fo \n号主精神病，自私自利，为发言致歉，爱你们",
+        "id": "2053366838248259584",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128182515265618236",
+        "name": "丢掉那些药",
+        "pinned_tweet_id": "2057485786535313415",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2053366838248259584/1779364146",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2057427639531638786/4bR3vvpl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 188,
+          "following_count": 184,
+          "like_count": 697,
+          "listed_count": 0,
+          "media_count": 26,
+          "tweet_count": 941
+        },
+        "url": "",
+        "username": "Cassie2meqwq",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-08-28T02:45:38.000Z",
+        "description": "人生楽しすぎる\n普段日常垢兼推し垢\n鯖升コモリ 稚魚",
+        "id": "769727611517833216",
+        "is_identity_verified": false,
+        "location": "愛知",
+        "most_recent_tweet_id": "2127424386462519322",
+        "name": "関係者以外立入禁止",
+        "pinned_tweet_id": "1365609109651746816",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/769727611517833216/1705659836",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107558620837916672/Gkr9RDiJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2774,
+          "following_count": 579,
+          "like_count": 13072,
+          "listed_count": 88,
+          "media_count": 1382,
+          "tweet_count": 24559
+        },
+        "url": "",
+        "username": "knkngigi2",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

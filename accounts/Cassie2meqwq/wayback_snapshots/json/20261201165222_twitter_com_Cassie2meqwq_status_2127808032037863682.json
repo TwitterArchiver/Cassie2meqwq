@@ -1,0 +1,255 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2053366838248259584",
+    "conversation_id": "2127717277793714347",
+    "created_at": "2026-12-01T16:52:22.000Z",
+    "display_text_range": [
+      9,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T17:52:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127808032037863682"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "2115051629892546560",
+          "start": 0,
+          "username": "Sunxcll"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127808032037863682",
+    "in_reply_to_user_id": "2115051629892546560",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127717277793714347",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Sunxcll 死公畜，怎么不自己艹自己去死"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1380,
+        "media_key": "3_2127717257556160512",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYcrkpcacAAswLU.jpg",
+        "width": 1179
+      },
+      {
+        "height": 1728,
+        "media_key": "3_2127717257627475968",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYcrkptaoAAYUNI.jpg",
+        "width": 1179
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2053366838248259584",
+        "conversation_id": "2127717277793714347",
+        "created_at": "2026-12-01T16:52:22.000Z",
+        "display_text_range": [
+          9,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T17:52:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127808032037863682"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2115051629892546560",
+              "start": 0,
+              "username": "Sunxcll"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127808032037863682",
+        "in_reply_to_user_id": "2115051629892546560",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127717277793714347",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Sunxcll 死公畜，怎么不自己艹自己去死"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127717257556160512",
+            "3_2127717257627475968"
+          ]
+        },
+        "author_id": "2115051629892546560",
+        "conversation_id": "2127717277793714347",
+        "created_at": "2026-12-01T10:51:44.000Z",
+        "display_text_range": [
+          0,
+          144
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T11:51:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127717277793714347"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/MRAlugQ65K",
+              "end": 168,
+              "expanded_url": "https://x.com/Sunxcll/status/2127717277793714347/photo/1",
+              "media_key": "3_2127717257556160512",
+              "start": 145,
+              "url": "https://t.co/MRAlugQ65K"
+            },
+            {
+              "display_url": "pic.x.com/MRAlugQ65K",
+              "end": 168,
+              "expanded_url": "https://x.com/Sunxcll/status/2127717277793714347/photo/2",
+              "media_key": "3_2127717257627475968",
+              "start": 145,
+              "url": "https://t.co/MRAlugQ65K"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127717277793714347",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2127717257556160512"
+          },
+          {
+            "media_key": "3_2127717257627475968"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2089,
+          "like_count": 5,
+          "quote_count": 1,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "张雨轩，20岁，中国籍，住东京台东区浅草桥，在日语学校读书；遇害者是19岁的大学一年级学生梁濑遥，住千叶县四街道市 陌生人案发前两个半小时，\n给在中国的母亲打过电话，\n我想见母亲，但她没有来见我。如果在日本犯罪，就能见到她了\n他承认作案地点和目标都是刻意挑的，挑不会反抗女性，预谋随机杀人 https://t.co/MRAlugQ65K"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-10T06:50:59.000Z",
+        "description": "| 已成年| BPD | OVERDOSE | BISEXUAL | 文青病｜语言是 中韩英|查成分互fo \n号主精神病，自私自利，为发言致歉，爱你们",
+        "id": "2053366838248259584",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127808032037863682",
+        "name": "丢掉那些药",
+        "pinned_tweet_id": "2057485786535313415",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2053366838248259584/1779364146",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2057427639531638786/4bR3vvpl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 189,
+          "following_count": 183,
+          "like_count": 678,
+          "listed_count": 0,
+          "media_count": 25,
+          "tweet_count": 932
+        },
+        "url": "",
+        "username": "Cassie2meqwq",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-27T12:06:19.000Z",
+        "description": ". 死に近づき、苦しみに向き合い、現実の世界に向き合い、生命の不条理を見抜き、対立と生命の価値に向き合い、すべての論争に向き合い、不条理な世界を感じる",
+        "id": "2115051629892546560",
+        "is_identity_verified": false,
+        "location": "认知主义新世界",
+        "most_recent_tweet_id": "2127771872393908443",
+        "name": "Sun xc",
+        "pinned_tweet_id": "2120781295064437117",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2115051629892546560/1795610199",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126364252248420352/GM-k2k6T_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 503,
+          "following_count": 154,
+          "like_count": 495,
+          "listed_count": 0,
+          "media_count": 36,
+          "tweet_count": 84
+        },
+        "url": "",
+        "username": "Sunxcll",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

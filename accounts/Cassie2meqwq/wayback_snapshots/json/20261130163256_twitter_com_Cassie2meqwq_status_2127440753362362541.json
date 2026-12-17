@@ -1,0 +1,202 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2053366838248259584",
+    "conversation_id": "2127440753362362541",
+    "created_at": "2026-11-30T16:32:56.000Z",
+    "display_text_range": [
+      0,
+      76
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T17:32:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127440753362362541"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "2001888968431034368",
+          "start": 3,
+          "username": "ChapulinCh76850"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127440753362362541",
+    "lang": "es",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 627
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126476695460782335",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ChapulinCh76850: yo nunka he abusado de las drogas yo las trato kon amor"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2053366838248259584",
+        "conversation_id": "2127440753362362541",
+        "created_at": "2026-11-30T16:32:56.000Z",
+        "display_text_range": [
+          0,
+          76
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T17:32:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127440753362362541"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "2001888968431034368",
+              "start": 3,
+              "username": "ChapulinCh76850"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127440753362362541",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 627
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126476695460782335",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ChapulinCh76850: yo nunka he abusado de las drogas yo las trato kon amor"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2001888968431034368",
+        "conversation_id": "2126476695460782335",
+        "created_at": "2026-11-28T00:42:06.000Z",
+        "display_text_range": [
+          0,
+          55
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T01:42:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126476695460782335"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2126476695460782335",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 61,
+          "impression_count": 31061,
+          "like_count": 1830,
+          "quote_count": 14,
+          "reply_count": 6,
+          "retweet_count": 627
+        },
+        "reply_settings": "everyone",
+        "text": "yo nunka he abusado de las drogas yo las trato kon amor"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-10T06:50:59.000Z",
+        "description": "| 已成年| BPD | OVERDOSE | BISEXUAL | 文青病｜语言是 中韩英|查成分互fo \n号主精神病，自私自利，为发言致歉，爱你们",
+        "id": "2053366838248259584",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127440753362362541",
+        "name": "丢掉那些药",
+        "pinned_tweet_id": "2057485786535313415",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2053366838248259584/1779364146",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2057427639531638786/4bR3vvpl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 190,
+          "following_count": 182,
+          "like_count": 658,
+          "listed_count": 0,
+          "media_count": 24,
+          "tweet_count": 925
+        },
+        "url": "",
+        "username": "Cassie2meqwq",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-12-19T05:35:38.000Z",
+        "description": "✿\n𝙞𝙣𝙨𝙞𝙜𝙣𝙞𝙛𝙞𝙘𝙖𝙣𝙩",
+        "id": "2001888968431034368",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127282206858936451",
+        "name": "solrmi",
+        "pinned_tweet_id": "2124250014545289306",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2001888968431034368/1789345616",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118969735802941440/SauR7V8K_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 221,
+          "following_count": 35,
+          "like_count": 5801,
+          "listed_count": 0,
+          "media_count": 71,
+          "tweet_count": 1430
+        },
+        "url": "",
+        "username": "ChapulinCh76850",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

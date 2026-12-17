@@ -1,0 +1,414 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2122350346999619584"
+      ],
+      "media_source_tweet_id": [
+        "2122350363504198116"
+      ]
+    },
+    "author_id": "2053366838248259584",
+    "conversation_id": "2123063274313044102",
+    "created_at": "2026-11-18T14:38:23.000Z",
+    "display_text_range": [
+      0,
+      104
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T15:38:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123063274313044102"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "2008981239764836352",
+          "start": 3,
+          "username": "arthur96322286"
+        },
+        {
+          "end": 29,
+          "id": "2106862750450233344",
+          "start": 20,
+          "username": "goszarde"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/AeH30t691G",
+          "end": 104,
+          "expanded_url": "https://x.com/melyszz/status/2122350363504198116/video/1",
+          "media_key": "13_2122350346999619584",
+          "start": 81,
+          "url": "https://t.co/AeH30t691G"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123063274313044102",
+    "lang": "pt",
+    "media_metadata": [
+      {
+        "media_key": "13_2122350346999619584"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 19
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122836156727382112",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @arthur96322286: @goszarde Eu com gente que faz piada com a morte de animais \nhttps://t.co/AeH30t691G"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 7987,
+        "height": 720,
+        "media_key": "13_2122350346999619584",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2122350346999619584/img/C9Wmej3aIzY-ekXM.jpg",
+        "public_metrics": {
+          "view_count": 1110062
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122350346999619584/vid/avc1/348x270/n8hLHvz4eru_Ct15.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122350346999619584/vid/avc1/464x360/AMUuc7PUmiwynAW7.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122350346999619584/vid/avc1/928x720/BI7AwwMvDUSjaMed.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2122350346999619584/pl/LVKLqKhxjfXSm0Lg.m3u8"
+          }
+        ],
+        "width": 928
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2122350346999619584"
+          ],
+          "media_source_tweet_id": [
+            "2122350363504198116"
+          ]
+        },
+        "author_id": "2053366838248259584",
+        "conversation_id": "2123063274313044102",
+        "created_at": "2026-11-18T14:38:23.000Z",
+        "display_text_range": [
+          0,
+          104
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T15:38:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123063274313044102"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "2008981239764836352",
+              "start": 3,
+              "username": "arthur96322286"
+            },
+            {
+              "end": 29,
+              "id": "2106862750450233344",
+              "start": 20,
+              "username": "goszarde"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/AeH30t691G",
+              "end": 104,
+              "expanded_url": "https://x.com/melyszz/status/2122350363504198116/video/1",
+              "media_key": "13_2122350346999619584",
+              "start": 81,
+              "url": "https://t.co/AeH30t691G"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123063274313044102",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "13_2122350346999619584"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 19
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122836156727382112",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @arthur96322286: @goszarde Eu com gente que faz piada com a morte de animais \nhttps://t.co/AeH30t691G"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2122350346999619584"
+          ],
+          "media_source_tweet_id": [
+            "2122350363504198116"
+          ]
+        },
+        "author_id": "2008981239764836352",
+        "conversation_id": "2122766721354174764",
+        "created_at": "2026-11-17T23:35:54.000Z",
+        "display_text_range": [
+          10,
+          84
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T00:35:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122836156727382112"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2106862750450233344",
+              "start": 0,
+              "username": "goszarde"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/AeH30t691G",
+              "end": 84,
+              "expanded_url": "https://x.com/melyszz/status/2122350363504198116/video/1",
+              "media_key": "13_2122350346999619584",
+              "start": 61,
+              "url": "https://t.co/AeH30t691G"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122836156727382112",
+        "in_reply_to_user_id": "2106862750450233344",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "13_2122350346999619584"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 6054,
+          "like_count": 327,
+          "quote_count": 0,
+          "reply_count": 7,
+          "retweet_count": 19
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122766721354174764",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@goszarde Eu com gente que faz piada com a morte de animais \nhttps://t.co/AeH30t691G"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2122350346999619584"
+          ]
+        },
+        "author_id": "1597370178018414595",
+        "conversation_id": "2122350363504198116",
+        "created_at": "2026-11-16T15:25:32.000Z",
+        "display_text_range": [
+          0,
+          79
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T16:25:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122350363504198116"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/3fNfICIXcv",
+              "end": 103,
+              "expanded_url": "https://x.com/melyszz/status/2122350363504198116/video/1",
+              "media_key": "13_2122350346999619584",
+              "start": 80,
+              "url": "https://t.co/3fNfICIXcv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122350363504198116",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "13_2122350346999619584"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 7289,
+          "impression_count": 2292786,
+          "like_count": 124502,
+          "quote_count": 857,
+          "reply_count": 153,
+          "retweet_count": 44197
+        },
+        "reply_settings": "everyone",
+        "text": "o que quero fazer quando me perguntam algo estúpido enquanto estou de mau humor https://t.co/3fNfICIXcv"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-10T06:50:59.000Z",
+        "description": "| 已成年| BPD | OVERDOSE | BISEXUAL | 文青病｜语言是 中韩英|查成分互fo \n号主精神病，自私自利，为发言致歉，爱你们",
+        "id": "2053366838248259584",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123063274313044102",
+        "name": "肉芽",
+        "pinned_tweet_id": "2057485786535313415",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2053366838248259584/1779364146",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2057427639531638786/4bR3vvpl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 191,
+          "following_count": 193,
+          "like_count": 572,
+          "listed_count": 0,
+          "media_count": 22,
+          "tweet_count": 889
+        },
+        "url": "",
+        "username": "Cassie2meqwq",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-07T19:17:35.000Z",
+        "description": "·:*¨༺ ♱✮♱༻¨*:··:*¨༺ ♱✮♱༻¨\nWell, screw that, and screw you\nYou will never have to hurt the way you know that I do\n·🎸⋆⭒˚｡⋆✩°｡⋆⸜ 🎧✮☠︎︎",
+        "id": "2008981239764836352",
+        "is_identity_verified": false,
+        "location": "labubulandia",
+        "most_recent_tweet_id": "2122836578321965288",
+        "name": "arthurinlove ｡ﾟ•┈୨♡୧┈•ﾟ｡🇵🇸",
+        "pinned_tweet_id": "2120886215926804564",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2008981239764836352/1793132092",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119585096495722496/ZTRnkaGA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 18,
+          "following_count": 74,
+          "like_count": 2219,
+          "listed_count": 0,
+          "media_count": 365,
+          "tweet_count": 2529
+        },
+        "url": "",
+        "username": "arthur96322286",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-04T21:51:46.000Z",
+        "description": "",
+        "id": "2106862750450233344",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122978898593906711",
+        "name": "Yas♡",
+        "pinned_tweet_id": "2122766721354174764",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2106862750450233344/1793565574",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107228332144144385/Caz4b1hy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 136,
+          "following_count": 131,
+          "like_count": 4253,
+          "listed_count": 0,
+          "media_count": 255,
+          "tweet_count": 1942
+        },
+        "url": "",
+        "username": "goszarde",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

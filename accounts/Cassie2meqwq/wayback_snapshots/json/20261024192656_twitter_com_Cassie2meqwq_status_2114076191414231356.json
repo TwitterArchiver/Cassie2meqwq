@@ -1,0 +1,273 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2053366838248259584",
+    "conversation_id": "2114076191414231356",
+    "created_at": "2026-10-24T19:26:56.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-24T20:26:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114076191414231356"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "219923591",
+          "start": 3,
+          "username": "dilasorel"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114076191414231356",
+    "lang": "tr",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1097
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113923199566307772",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @dilasorel: birini tüm kusurlarıyla sevebiliyorken birinin beni sevmesi için kusursuz olmam gerekiyormuş gibi hissediyorum. https://t.co…"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 23133,
+        "height": 480,
+        "media_key": "13_2111546498768945152",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2111546498768945152/img/odRLgnXaoSNG5P4o.jpg",
+        "public_metrics": {
+          "view_count": 246079
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2111546498768945152/vid/avc1/360x270/okBK1R88y6q8TLlf.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2111546498768945152/vid/avc1/480x360/7E88EWzEgjBSxpyo.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2111546498768945152/vid/avc1/640x480/Fsyj5Ocs6DyKa1KX.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2111546498768945152/pl/rfkRSk1_7DMHYSPk.m3u8?v=cfc"
+          }
+        ],
+        "width": 640
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2053366838248259584",
+        "conversation_id": "2114076191414231356",
+        "created_at": "2026-10-24T19:26:56.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T20:26:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114076191414231356"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "219923591",
+              "start": 3,
+              "username": "dilasorel"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114076191414231356",
+        "lang": "tr",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1097
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113923199566307772",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @dilasorel: birini tüm kusurlarıyla sevebiliyorken birinin beni sevmesi için kusursuz olmam gerekiyormuş gibi hissediyorum. https://t.co…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2111546498768945152"
+          ],
+          "media_source_tweet_id": [
+            "2111546540133380517"
+          ]
+        },
+        "author_id": "219923591",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2113923199566307772",
+        "created_at": "2026-10-24T09:19:00.000Z",
+        "display_text_range": [
+          0,
+          135
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T10:19:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113923199566307772"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/WJMNVt08un",
+              "end": 135,
+              "expanded_url": "https://x.com/erymngk/status/2111546540133380517/video/1",
+              "media_key": "13_2111546498768945152",
+              "start": 112,
+              "url": "https://t.co/WJMNVt08un"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113923199566307772",
+        "lang": "tr",
+        "media_metadata": [
+          {
+            "media_key": "13_2111546498768945152"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 221,
+          "impression_count": 37553,
+          "like_count": 4106,
+          "quote_count": 29,
+          "reply_count": 6,
+          "retweet_count": 1097
+        },
+        "reply_settings": "everyone",
+        "text": "birini tüm kusurlarıyla sevebiliyorken birinin beni sevmesi için kusursuz olmam gerekiyormuş gibi hissediyorum. https://t.co/WJMNVt08un"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-10T06:50:59.000Z",
+        "description": "| 已成年| BPD | OVERDOSE | BISEXUAL | 文青病｜语言是 中韩英|查成分互fo \n号主精神病，自私自利，为发言致歉，爱你们",
+        "id": "2053366838248259584",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114076191414231356",
+        "name": "肉芽",
+        "pinned_tweet_id": "2057485786535313415",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2053366838248259584/1779364146",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2057427639531638786/4bR3vvpl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 201,
+          "following_count": 204,
+          "like_count": 511,
+          "listed_count": 0,
+          "media_count": 22,
+          "tweet_count": 836
+        },
+        "url": "",
+        "username": "Cassie2meqwq",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2010-11-26T08:09:42.000Z",
+        "description": "♡ pretty mind, pretty life",
+        "id": "219923591",
+        "is_identity_verified": false,
+        "location": "Bodrum, Muğla",
+        "most_recent_tweet_id": "2114044247196184833",
+        "name": "dila 🦢",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/219923591/1790966579",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106132911212711936/u9B9cD26_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1132,
+          "following_count": 562,
+          "like_count": 4025,
+          "listed_count": 2,
+          "media_count": 28,
+          "tweet_count": 75
+        },
+        "url": "",
+        "username": "dilasorel",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

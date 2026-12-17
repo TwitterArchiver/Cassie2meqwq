@@ -1,0 +1,323 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2053366838248259584",
+    "conversation_id": "2111272559119352183",
+    "created_at": "2026-10-18T16:30:55.000Z",
+    "display_text_range": [
+      21,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T17:30:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111857570701070806"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2009619787799031808",
+          "start": 0,
+          "username": "sanyouruo"
+        },
+        {
+          "end": 20,
+          "id": "1870251262048116736",
+          "start": 11,
+          "username": "Hjjrdihu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111857570701070806",
+    "in_reply_to_user_id": "2009619787799031808",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111272559119352183",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@sanyouruo @Hjjrdihu 星星"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2111272541687840768",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUy_MM9XAAA1HFE.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2111272541683687424",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUy_MM8XoAA2lvA.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2053366838248259584",
+        "conversation_id": "2111272559119352183",
+        "created_at": "2026-10-18T16:30:55.000Z",
+        "display_text_range": [
+          21,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T17:30:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111857570701070806"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2009619787799031808",
+              "start": 0,
+              "username": "sanyouruo"
+            },
+            {
+              "end": 20,
+              "id": "1870251262048116736",
+              "start": 11,
+              "username": "Hjjrdihu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111857570701070806",
+        "in_reply_to_user_id": "2009619787799031808",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111272559119352183",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@sanyouruo @Hjjrdihu 星星"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111272541687840768",
+            "3_2111272541683687424"
+          ]
+        },
+        "author_id": "2009619787799031808",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2111272559119352183",
+        "created_at": "2026-10-17T01:46:18.000Z",
+        "display_text_range": [
+          0,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T02:46:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111272559119352183"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 30,
+              "id": "1870251262048116736",
+              "start": 21,
+              "username": "Hjjrdihu"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/ESh9OKMDDc",
+              "end": 54,
+              "expanded_url": "https://x.com/sanyouruo/status/2111272559119352183/photo/1",
+              "media_key": "3_2111272541687840768",
+              "start": 31,
+              "url": "https://t.co/ESh9OKMDDc"
+            },
+            {
+              "display_url": "pic.x.com/ESh9OKMDDc",
+              "end": 54,
+              "expanded_url": "https://x.com/sanyouruo/status/2111272559119352183/photo/1",
+              "media_key": "3_2111272541683687424",
+              "start": 31,
+              "url": "https://t.co/ESh9OKMDDc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111272559119352183",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111272541687840768"
+          },
+          {
+            "media_key": "3_2111272541683687424"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 92,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "时隔（多长时间忘了）终于吃上pr舒服舒服呀@Hjjrdihu https://t.co/ESh9OKMDDc"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-10T06:50:59.000Z",
+        "description": "| 已成年| BD | OVERDOSE | BISEXUAL | 文青病｜语言是 中韩英|查成分互fo 不是同类请走开\n此帐号是号主反复飞翔中乱语和上学戒毒让人想死\n号主精神病，自私自利，为发言致歉，爱你们",
+        "id": "2053366838248259584",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111857570701070806",
+        "name": "酸性✝️",
+        "pinned_tweet_id": "2057485786535313415",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2053366838248259584/1779364146",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2057427639531638786/4bR3vvpl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 198,
+          "following_count": 198,
+          "like_count": 446,
+          "listed_count": 0,
+          "media_count": 23,
+          "tweet_count": 792
+        },
+        "url": "",
+        "username": "Cassie2meqwq",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-09T13:34:40.000Z",
+        "description": "廢話｜",
+        "id": "2009619787799031808",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111370658047242694",
+        "name": "口區吐牛勿",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2009619787799031808/1772633933",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2029474800456896512/5BJUta8W_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 38,
+          "following_count": 126,
+          "like_count": 699,
+          "listed_count": 0,
+          "media_count": 13,
+          "tweet_count": 325
+        },
+        "url": "",
+        "username": "sanyouruo",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-12-20T23:33:53.000Z",
+        "description": "大量普普哦\n二号：@3kb2i9",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 16,
+                "start": 9,
+                "username": "3kb2i9"
+              }
+            ]
+          }
+        },
+        "id": "1870251262048116736",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111796333799682534",
+        "name": "奇幻之旅（pr出售，塞奈普汀）",
+        "pinned_tweet_id": "2109954112905494636",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107783972902289408/JzM-ko-z_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 162,
+          "following_count": 189,
+          "like_count": 32,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 69
+        },
+        "url": "",
+        "username": "Hjjrdihu",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

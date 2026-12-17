@@ -1,0 +1,403 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2132145382767435776"
+      ],
+      "media_source_tweet_id": [
+        "2132145398135275773"
+      ]
+    },
+    "author_id": "2053366838248259584",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2132909889051910436",
+    "created_at": "2026-12-15T18:45:19.000Z",
+    "display_text_range": [
+      0,
+      42
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-15T19:45:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132909889051910436"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "2083706903549419520",
+          "start": 3,
+          "username": "guaporemystic"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/AInarKEQU2",
+          "end": 42,
+          "expanded_url": "https://x.com/deettarded/status/2132145398135275773/video/1",
+          "media_key": "13_2132145382767435776",
+          "start": 19,
+          "url": "https://t.co/AInarKEQU2"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132909889051910436",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "13_2132145382767435776"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 166
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132579903321084350",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @guaporemystic: https://t.co/AInarKEQU2"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 11000,
+        "height": 720,
+        "media_key": "13_2132145382767435776",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2132145382767435776/img/9_LXfFgZhIZO8sqV.jpg",
+        "public_metrics": {
+          "view_count": 28059
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2132145382767435776/vid/avc1/360x270/7djSlDbBt8nY-XMB.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2132145382767435776/vid/avc1/480x360/EakkIy-ro6bRWGSZ.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2132145382767435776/vid/avc1/960x720/pGxRTQ1asZg1xH_y.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2132145382767435776/pl/iLXm18aYkRzaxsSC.m3u8?v=4ef"
+          }
+        ],
+        "width": 960
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2132145382767435776"
+          ],
+          "media_source_tweet_id": [
+            "2132145398135275773"
+          ]
+        },
+        "author_id": "2053366838248259584",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2132909889051910436",
+        "created_at": "2026-12-15T18:45:19.000Z",
+        "display_text_range": [
+          0,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T19:45:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132909889051910436"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "2083706903549419520",
+              "start": 3,
+              "username": "guaporemystic"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/AInarKEQU2",
+              "end": 42,
+              "expanded_url": "https://x.com/deettarded/status/2132145398135275773/video/1",
+              "media_key": "13_2132145382767435776",
+              "start": 19,
+              "url": "https://t.co/AInarKEQU2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132909889051910436",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2132145382767435776"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 166
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132579903321084350",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @guaporemystic: https://t.co/AInarKEQU2"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2132145382767435776"
+          ],
+          "media_source_tweet_id": [
+            "2132145398135275773"
+          ]
+        },
+        "author_id": "2083706903549419520",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2132579903321084350",
+        "created_at": "2026-12-14T20:54:05.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T21:54:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132579903321084350"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/AInarKEQU2",
+              "end": 23,
+              "expanded_url": "https://x.com/deettarded/status/2132145398135275773/video/1",
+              "media_key": "13_2132145382767435776",
+              "start": 0,
+              "url": "https://t.co/AInarKEQU2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132579903321084350",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2132145382767435776"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 114,
+          "impression_count": 7227,
+          "like_count": 696,
+          "quote_count": 1,
+          "reply_count": 2,
+          "retweet_count": 166
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/AInarKEQU2"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2132145382767435776"
+          ]
+        },
+        "author_id": "2071347844049457152",
+        "conversation_id": "2132145398135275773",
+        "created_at": "2026-12-13T16:07:30.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T17:07:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132145398135275773"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/W3rZnCwg4A",
+              "end": 31,
+              "expanded_url": "https://x.com/deettarded/status/2132145398135275773/video/1",
+              "media_key": "13_2132145382767435776",
+              "start": 8,
+              "url": "https://t.co/W3rZnCwg4A"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132145398135275773",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2132145382767435776"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1111,
+          "impression_count": 89472,
+          "like_count": 6059,
+          "quote_count": 35,
+          "reply_count": 0,
+          "retweet_count": 1589
+        },
+        "reply_settings": "mentionedUsers",
+        "text": "(-)_(-) https://t.co/W3rZnCwg4A"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-10T06:50:59.000Z",
+        "description": "| 已成年| BPD | OVERDOSE | BISEXUAL | 文青病｜语言是 中韩英|查成分互fo \n号主精神病，自私自利，为发言致歉，爱你们",
+        "id": "2053366838248259584",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2132909889051910436",
+        "name": "丢掉那些药",
+        "pinned_tweet_id": "2057485786535313415",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2053366838248259584/1779364146",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2057427639531638786/4bR3vvpl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 189,
+          "following_count": 195,
+          "like_count": 749,
+          "listed_count": 0,
+          "media_count": 26,
+          "tweet_count": 955
+        },
+        "url": "",
+        "username": "Cassie2meqwq",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-02T00:11:58.000Z",
+        "description": "Social-Democrata\nEditor\n3º Conta",
+        "id": "2083706903549419520",
+        "is_identity_verified": false,
+        "location": " Território Federal do Guaporé",
+        "most_recent_tweet_id": "2132708542134227333",
+        "name": "p3dro_k13",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2083706903549419520/1792278935",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099700087341428736/R4ar_bbZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 149,
+          "following_count": 283,
+          "like_count": 10564,
+          "listed_count": 1,
+          "media_count": 102,
+          "tweet_count": 2941
+        },
+        "url": "",
+        "username": "guaporemystic",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

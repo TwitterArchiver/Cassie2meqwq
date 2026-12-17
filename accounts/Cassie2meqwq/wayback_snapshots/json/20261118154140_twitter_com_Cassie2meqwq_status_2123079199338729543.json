@@ -1,0 +1,331 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2122891953368899585"
+      ],
+      "media_source_tweet_id": [
+        "2122891962667688393"
+      ]
+    },
+    "author_id": "2053366838248259584",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2123079199338729543",
+    "created_at": "2026-11-18T15:41:40.000Z",
+    "display_text_range": [
+      0,
+      40
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T16:41:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123079199338729543"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1671031420884590592",
+          "start": 3,
+          "username": "Florfunebre"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/rC1d8fb0Py",
+          "end": 40,
+          "expanded_url": "https://x.com/Florfunebre/status/2122891962667688393/photo/1",
+          "media_key": "3_2122891953368899585",
+          "start": 17,
+          "url": "https://t.co/rC1d8fb0Py"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123079199338729543",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2122891953368899585"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 674
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122891962667688393",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Florfunebre: https://t.co/rC1d8fb0Py"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 828,
+        "media_key": "3_2122891953368899585",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXYG--kWoAEEk9m.jpg",
+        "width": 1293
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122891953368899585"
+          ],
+          "media_source_tweet_id": [
+            "2122891962667688393"
+          ]
+        },
+        "author_id": "2053366838248259584",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2123079199338729543",
+        "created_at": "2026-11-18T15:41:40.000Z",
+        "display_text_range": [
+          0,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T16:41:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123079199338729543"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1671031420884590592",
+              "start": 3,
+              "username": "Florfunebre"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/rC1d8fb0Py",
+              "end": 40,
+              "expanded_url": "https://x.com/Florfunebre/status/2122891962667688393/photo/1",
+              "media_key": "3_2122891953368899585",
+              "start": 17,
+              "url": "https://t.co/rC1d8fb0Py"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123079199338729543",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2122891953368899585"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 674
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122891962667688393",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Florfunebre: https://t.co/rC1d8fb0Py"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122891953368899585"
+          ]
+        },
+        "author_id": "1671031420884590592",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2122891962667688393",
+        "created_at": "2026-11-18T03:17:39.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T04:17:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122891962667688393"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/rC1d8fb0Py",
+              "end": 23,
+              "expanded_url": "https://x.com/Florfunebre/status/2122891962667688393/photo/1",
+              "media_key": "3_2122891953368899585",
+              "start": 0,
+              "url": "https://t.co/rC1d8fb0Py"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122891962667688393",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2122891953368899585"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 242,
+          "impression_count": 29324,
+          "like_count": 3796,
+          "quote_count": 17,
+          "reply_count": 0,
+          "retweet_count": 674
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/rC1d8fb0Py"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-10T06:50:59.000Z",
+        "description": "| 已成年| BPD | OVERDOSE | BISEXUAL | 文青病｜语言是 中韩英|查成分互fo \n号主精神病，自私自利，为发言致歉，爱你们",
+        "id": "2053366838248259584",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123079199338729543",
+        "name": "肉芽",
+        "pinned_tweet_id": "2057485786535313415",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2053366838248259584/1779364146",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2057427639531638786/4bR3vvpl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 191,
+          "following_count": 193,
+          "like_count": 574,
+          "listed_count": 0,
+          "media_count": 22,
+          "tweet_count": 893
+        },
+        "url": "",
+        "username": "Cassie2meqwq",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-06-20T05:45:23.000Z",
+        "description": "ㅤㅤㅤㅤㅤ\nㅤㅤㅤℭuída —me ,\n         ㅤㅤㅤ entre las ruinas (de tu corazón).\nㅤㅤㅤ",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "tellonym.me/Sombradevampiro",
+                "end": 23,
+                "expanded_url": "https://tellonym.me/Sombradevampiro",
+                "start": 0,
+                "url": "https://t.co/TwMaBTnuAH"
+              }
+            ]
+          }
+        },
+        "id": "1671031420884590592",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122891962667688393",
+        "name": "Ojos de videotape,",
+        "pinned_tweet_id": "2118487825632903271",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1671031420884590592/1792299912",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120565484705738753/YiDDwbd7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 318,
+          "following_count": 305,
+          "like_count": 1000,
+          "listed_count": 0,
+          "media_count": 18,
+          "tweet_count": 169
+        },
+        "url": "https://t.co/TwMaBTnuAH",
+        "username": "Florfunebre",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
